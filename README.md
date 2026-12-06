@@ -54,7 +54,7 @@ cd Virtual-Assistant
 cd backend
 npm install
 cp .env.example .env   # fill in your values
-npm run dev            # http://localhost:5000
+npm start              # http://localhost:5000
 
 # frontend (new terminal)
 cd ../frontend
@@ -70,7 +70,7 @@ npm run dev            # http://localhost:5173
 | MONGODB_URL | MongoDB connection string |
 | JWT_SECRET | Secret for signing JWTs |
 | Gemini_API_URL | Gemini generateContent URL including your API key |
-| CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET | Cloudinary credentials for avatar uploads |
+| CLOUD_NAME, CLOUD_API_KEY, CLOUDINARY_SECRET | Cloudinary credentials for avatar uploads |
 
 ## What I learned
 
